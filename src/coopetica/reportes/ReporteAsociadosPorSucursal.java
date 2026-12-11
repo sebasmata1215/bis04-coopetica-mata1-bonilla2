@@ -18,6 +18,11 @@ import java.time.format.DateTimeFormatter;
  */
 public class ReporteAsociadosPorSucursal implements Reporte {
 
+    /** Crea el reporte de asociados por sucursal. */
+    public ReporteAsociadosPorSucursal() {
+        // Sin estado propio.
+    }
+
     @Override
     public String getTitulo() {
         return "Asociados por sucursal con saldo de aportes";

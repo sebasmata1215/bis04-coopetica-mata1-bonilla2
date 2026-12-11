@@ -19,6 +19,11 @@ public class InteresSimple implements PoliticaInteres {
     /** Nombre con el que se guarda esta politica en archivo. */
     public static final String NOMBRE = "SIMPLE";
 
+    /** Crea la politica de interes simple. */
+    public InteresSimple() {
+        // Sin estado propio.
+    }
+
     @Override
     public String getNombre() {
         return NOMBRE;

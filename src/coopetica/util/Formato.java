@@ -35,8 +35,8 @@ public final class Formato {
         formato.setMaximumFractionDigits(2);
         // Java usa espacios "duros" como separador de miles en es-CR; se cambian
         // por espacios normales para que los reportes en texto se lean bien.
-        String texto = formato.format(monto).replace(' ', ' ').replace(' ', ' ');
-        return "₡" + texto;
+        String texto = formato.format(Math.abs(monto)).replace('\u00A0', ' ').replace('\u202F', ' ');
+        return (monto < 0 ? "-" : "") + "\u20A1" + texto;
     }
 
     /**

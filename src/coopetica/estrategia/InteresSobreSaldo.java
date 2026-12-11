@@ -19,6 +19,11 @@ public class InteresSobreSaldo implements PoliticaInteres {
     /** Nombre con el que se guarda esta politica en archivo. */
     public static final String NOMBRE = "SOBRE_SALDO";
 
+    /** Crea la politica de interes sobre saldo. */
+    public InteresSobreSaldo() {
+        // Sin estado propio.
+    }
+
     @Override
     public String getNombre() {
         return NOMBRE;

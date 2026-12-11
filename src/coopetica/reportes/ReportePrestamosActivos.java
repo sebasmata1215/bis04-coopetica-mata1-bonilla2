@@ -18,6 +18,11 @@ import java.util.List;
  */
 public class ReportePrestamosActivos implements Reporte {
 
+    /** Crea el reporte de prestamos activos. */
+    public ReportePrestamosActivos() {
+        // Sin estado propio.
+    }
+
     @Override
     public String getTitulo() {
         return "Estado de los prestamos activos";
