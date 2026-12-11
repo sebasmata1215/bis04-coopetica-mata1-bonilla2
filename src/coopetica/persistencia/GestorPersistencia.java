@@ -218,7 +218,7 @@ public final class GestorPersistencia {
         List<Asociado> listaAsociados = new ArrayList<>();
         for (String[] campos : leerRegistros(ARCHIVO_ASOCIADOS, 5)) {
             Sucursal sucursal = sucursales.get(campos[3].toUpperCase());
-            Double saldo = convertirDecimal(campos[4], ARCHIVO_ASOCIADOS);
+            Double saldo = convertirDecimal(campos[4]);
             if (sucursal == null || saldo == null || asociados.containsKey(campos[0])) {
                 advertencias.add(ARCHIVO_ASOCIADOS + ": se omitio el asociado " + campos[0]
                         + " (sucursal inexistente, saldo invalido o cedula repetida).");
@@ -351,11 +351,16 @@ public final class GestorPersistencia {
         return null;
     }
 
-    private Double convertirDecimal(String texto, String archivo) {
+    /**
+     * Convierte un texto en numero sin lanzar excepcion.
+     *
+     * @param texto texto leido del archivo
+     * @return el numero, o null si el texto no es un numero valido
+     */
+    private static Double convertirDecimal(String texto) {
         try {
             return Double.parseDouble(texto);
         } catch (NumberFormatException e) {
-            advertencias.add(archivo + ": numero invalido (" + texto + ").");
             return null;
         }
     }
