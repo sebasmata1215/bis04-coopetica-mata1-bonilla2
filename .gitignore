@@ -1,6 +1,14 @@
+# Archivos generados por NetBeans / Ant
 build/
 dist/
 nbproject/private/
 *.class
 *.jar
-/Coopetica/nbproject/private/
+
+# Datos de ejecucion local (los de prueba viven en datos/ejemplo/)
+datos/*.txt
+datos/reportes/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

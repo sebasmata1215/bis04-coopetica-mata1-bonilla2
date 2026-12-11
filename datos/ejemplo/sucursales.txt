@@ -1,0 +1,3 @@
+SJ;San Jose Centro
+CA;Cartago
+HE;Heredia
