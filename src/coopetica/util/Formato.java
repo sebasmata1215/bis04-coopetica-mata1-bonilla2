@@ -33,7 +33,10 @@ public final class Formato {
         NumberFormat formato = NumberFormat.getNumberInstance(COSTA_RICA);
         formato.setMinimumFractionDigits(2);
         formato.setMaximumFractionDigits(2);
-        return "₡" + formato.format(monto);
+        // Java usa espacios "duros" como separador de miles en es-CR; se cambian
+        // por espacios normales para que los reportes en texto se lean bien.
+        String texto = formato.format(monto).replace(' ', ' ').replace(' ', ' ');
+        return "₡" + texto;
     }
 
     /**
