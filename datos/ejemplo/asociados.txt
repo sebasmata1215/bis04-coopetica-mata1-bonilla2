@@ -1,0 +1,7 @@
+112340567;A-0001;Ana Maria Mora Solis;SJ;250000.0
+301230456;A-0002;Luis Diego Vega Rojas;CA;150000.0
+205670890;A-0003;Carolina Jimenez Arias;SJ;95000.0
+304450123;A-0004;Jose Pablo Brenes Quiros;CA;320000.0
+401230789;A-0005;Maria Fernanda Ulate Vargas;HE;60000.0
+115670234;A-0006;Daniel Solano Castro;SJ;145000.0
+402340567;A-0007;Valeria Chaves Mena;HE;210000.0
